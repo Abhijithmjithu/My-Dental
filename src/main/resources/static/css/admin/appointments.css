@@ -1,0 +1,251 @@
+/* ===== MY DENTAL - Appointments Page ===== */
+.appointment-summary {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 16px;
+	margin-bottom: 24px;
+}
+
+.appointment-summary-card {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	background: var(--md-card);
+	border: 1px solid var(--md-border);
+	border-radius: var(--md-radius);
+	padding: 18px;
+}
+
+.appointment-summary-icon {
+	width: 45px;
+	height: 45px;
+	flex-shrink: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 11px;
+	background: var(--md-primary-soft);
+	color: var(--md-primary);
+	font-size: 21px;
+}
+
+.booked-icon {
+	background: #fff3cd;
+	color: #856404;
+}
+
+.completed-icon {
+	background: #dff5e5;
+	color: #218838;
+}
+
+.cancelled-icon {
+	background: #fdebec;
+	color: #dc3545;
+}
+
+.appointment-summary-card p {
+	color: var(--md-muted);
+	font-size: 12px;
+	margin: 0 0 4px;
+}
+
+.appointment-summary-card h3 {
+	color: var(--md-ink);
+	font-size: 23px;
+	font-weight: 700;
+	margin: 0;
+}
+
+.appointment-list-card {
+	border: 1px solid var(--md-border);
+	border-radius: var(--md-radius);
+	overflow: hidden;
+}
+
+.appointment-card-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 15px;
+	flex-wrap: wrap;
+	padding: 20px 22px;
+	background: #fff;
+	border-bottom: 1px solid var(--md-border);
+}
+
+.appointment-card-header h5 {
+	color: var(--md-ink);
+	font-size: 16px;
+	font-weight: 700;
+	margin: 0 0 4px;
+}
+
+.appointment-card-header p {
+	color: var(--md-muted);
+	font-size: 13px;
+	margin: 0;
+}
+
+.appointment-filters {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.appointment-search {
+	position: relative;
+	width: 240px;
+}
+
+.appointment-search i {
+	position: absolute;
+	left: 12px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: var(--md-muted);
+}
+
+.appointment-search input {
+	padding-left: 36px;
+}
+
+.appointment-filters select {
+	width: 145px;
+}
+
+.appointment-table {
+	min-width: 1050px;
+	margin-bottom: 0;
+}
+
+.appointment-table thead th {
+	background: #f8fafb;
+	color: var(--md-muted);
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.3px;
+	padding: 14px 12px;
+	white-space: nowrap;
+}
+
+.appointment-table tbody td {
+	padding: 16px 12px;
+	color: var(--md-ink);
+	font-size: 13px;
+	white-space: nowrap;
+}
+
+.appointment-table tbody td strong {
+	font-weight: 600;
+}
+
+.appointment-table-footer {
+	border-top: 1px solid var(--md-border);
+	padding: 14px 4px 0;
+	color: var(--md-muted);
+	font-size: 12px;
+}
+
+.action-btn {
+	width: 32px;
+	height: 32px;
+	border: none;
+	border-radius: 7px;
+	margin-right: 4px;
+	background: transparent;
+	font-size: 15px;
+	transition: 0.2s;
+}
+
+.view-btn {
+	color: #2874a6;
+	background: #e8f2fa;
+}
+
+.view-btn:hover {
+	background: #2874a6;
+	color: #fff;
+}
+
+.edit-btn {
+	color: var(--md-primary);
+	background: var(--md-primary-soft);
+}
+
+.edit-btn:hover {
+	background: var(--md-primary);
+	color: #fff;
+}
+
+.delete-btn {
+	color: #dc3545;
+	background: #fdebec;
+}
+
+.delete-btn:hover {
+	background: #dc3545;
+	color: #fff;
+}
+
+.modal-content {
+	border: none;
+	border-radius: 14px;
+	overflow: hidden;
+}
+
+.modal-header {
+	padding: 20px 24px;
+	border-bottom: 1px solid var(--md-border);
+}
+
+.modal-title {
+	color: var(--md-ink);
+	font-size: 18px;
+	font-weight: 700;
+}
+
+.modal-subtitle {
+	color: var(--md-muted);
+	font-size: 13px;
+	margin: 4px 0 0;
+}
+
+.modal-body {
+	padding: 24px;
+}
+
+.modal-footer {
+	border-top: 1px solid var(--md-border);
+	margin-top: 20px;
+}
+
+@media ( max-width : 1100px) {
+	.appointment-summary {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media ( max-width : 768px) {
+	.appointment-filters {
+		width: 100%;
+		flex-wrap: wrap;
+	}
+	.appointment-search {
+		flex: 1;
+		min-width: 180px;
+	}
+	.appointment-filters select {
+		flex: 1;
+	}
+}
+
+@media ( max-width : 576px) {
+	.appointment-summary {
+		grid-template-columns: 1fr;
+	}
+	.modal-body {
+		padding: 18px;
+	}
+}

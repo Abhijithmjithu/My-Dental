@@ -1,0 +1,242 @@
+/* ===== MY DENTAL - Bills Page ===== */
+.bill-summary {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 16px;
+	margin-bottom: 24px;
+}
+
+.bill-summary-card {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	background: var(--md-card);
+	border: 1px solid var(--md-border);
+	border-radius: var(--md-radius);
+	padding: 18px;
+}
+
+.bill-summary-icon {
+	width: 45px;
+	height: 45px;
+	flex-shrink: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 11px;
+	background: var(--md-primary-soft);
+	color: var(--md-primary);
+	font-size: 21px;
+}
+
+.paid-icon {
+	background: #e5f5eb;
+	color: #218838;
+}
+
+.partial-icon {
+	background: #fff3cd;
+	color: #a87900;
+}
+
+.unpaid-icon {
+	background: #fdeaea;
+	color: #dc3545;
+}
+
+.bill-summary-card p {
+	color: var(--md-muted);
+	font-size: 12px;
+	margin: 0 0 4px;
+}
+
+.bill-summary-card h3 {
+	color: var(--md-ink);
+	font-size: 23px;
+	font-weight: 700;
+	margin: 0;
+}
+
+.bill-list-card {
+	border: 1px solid var(--md-border);
+	border-radius: var(--md-radius);
+	overflow: hidden;
+}
+
+.bill-card-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 15px;
+	flex-wrap: wrap;
+	padding: 20px 22px;
+	background: #fff;
+	border-bottom: 1px solid var(--md-border);
+}
+
+.bill-card-header h5 {
+	color: var(--md-ink);
+	font-size: 16px;
+	font-weight: 700;
+	margin: 0 0 4px;
+}
+
+.bill-card-header p {
+	color: var(--md-muted);
+	font-size: 13px;
+	margin: 0;
+}
+
+.bill-filters {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.bill-search {
+	position: relative;
+	width: 240px;
+}
+
+.bill-search i {
+	position: absolute;
+	left: 12px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: var(--md-muted);
+}
+
+.bill-search input {
+	padding-left: 36px;
+}
+
+.bill-filters select {
+	width: 145px;
+}
+
+.bill-table {
+	min-width: 1050px;
+	margin-bottom: 0;
+}
+
+.bill-table thead th {
+	background: #f8fafb;
+	color: var(--md-muted);
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.3px;
+	padding: 14px 12px;
+	white-space: nowrap;
+}
+
+.bill-table tbody td {
+	padding: 16px 12px;
+	color: var(--md-ink);
+	font-size: 13px;
+	white-space: nowrap;
+}
+
+.bill-table tbody td strong {
+	font-weight: 600;
+}
+
+.bill-table-footer {
+	border-top: 1px solid var(--md-border);
+	padding: 14px 4px 0;
+	color: var(--md-muted);
+	font-size: 12px;
+}
+
+.action-btn {
+	width: 32px;
+	height: 32px;
+	border: none;
+	border-radius: 7px;
+	background: #e8f2fa;
+	color: #2874a6;
+	font-size: 15px;
+	transition: 0.2s;
+}
+
+.action-btn:hover {
+	background: #2874a6;
+	color: #fff;
+}
+
+.bill-calculation-note {
+	display: flex;
+	align-items: flex-start;
+	gap: 9px;
+	margin-top: 22px;
+	padding: 12px 14px;
+	background: var(--md-primary-soft);
+	color: var(--md-primary-dark);
+	border-radius: 8px;
+	font-size: 12px;
+}
+
+.bill-calculation-note i {
+	font-size: 15px;
+}
+
+.modal-content {
+	border: none;
+	border-radius: 14px;
+	overflow: hidden;
+}
+
+.modal-header {
+	padding: 20px 24px;
+	border-bottom: 1px solid var(--md-border);
+}
+
+.modal-title {
+	color: var(--md-ink);
+	font-size: 18px;
+	font-weight: 700;
+}
+
+.modal-subtitle {
+	color: var(--md-muted);
+	font-size: 13px;
+	margin: 4px 0 0;
+}
+
+.modal-body {
+	padding: 24px;
+}
+
+.modal-footer {
+	border-top: 1px solid var(--md-border);
+	margin-top: 20px;
+}
+
+@media ( max-width : 1100px) {
+	.bill-summary {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media ( max-width : 768px) {
+	.bill-filters {
+		width: 100%;
+		flex-wrap: wrap;
+	}
+	.bill-search {
+		flex: 1;
+		min-width: 180px;
+	}
+	.bill-filters select {
+		flex: 1;
+	}
+}
+
+@media ( max-width : 576px) {
+	.bill-summary {
+		grid-template-columns: 1fr;
+	}
+	.modal-body {
+		padding: 18px;
+	}
+}

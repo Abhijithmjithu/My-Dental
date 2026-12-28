@@ -1,0 +1,246 @@
+/* ===== MY DENTAL - Doctors Page ===== */
+.doctor-summary {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	background: var(--md-card);
+	border: 1px solid var(--md-border);
+	border-radius: var(--md-radius);
+	padding: 20px 24px;
+	margin-bottom: 24px;
+	max-width: 260px;
+}
+
+.doctor-summary-icon {
+	width: 48px;
+	height: 48px;
+	background: var(--md-primary-soft);
+	color: var(--md-primary);
+	border-radius: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 23px;
+}
+
+.doctor-summary p {
+	color: var(--md-muted);
+	font-size: 13px;
+	margin: 0 0 3px;
+}
+
+.doctor-summary h3 {
+	color: var(--md-ink);
+	font-size: 25px;
+	font-weight: 700;
+	margin: 0;
+}
+
+.doctor-list-card {
+	border: 1px solid var(--md-border);
+	border-radius: var(--md-radius);
+	overflow: hidden;
+}
+
+.doctor-card-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 15px;
+	flex-wrap: wrap;
+	padding: 20px 22px;
+	background: #fff;
+	border-bottom: 1px solid var(--md-border);
+}
+
+.doctor-card-header h5 {
+	color: var(--md-ink);
+	font-size: 16px;
+	font-weight: 700;
+	margin: 0 0 4px;
+}
+
+.doctor-card-header p {
+	color: var(--md-muted);
+	font-size: 13px;
+	margin: 0;
+}
+
+.doctor-search {
+	position: relative;
+	width: 260px;
+}
+
+.doctor-search i {
+	position: absolute;
+	left: 12px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: var(--md-muted);
+}
+
+.doctor-search input {
+	padding-left: 36px;
+}
+
+.doctor-table {
+	min-width: 800px;
+	margin-bottom: 0;
+}
+
+.doctor-table thead th {
+	background: #f8fafb;
+	color: var(--md-muted);
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.3px;
+	padding: 14px 12px;
+	white-space: nowrap;
+}
+
+.doctor-table tbody td {
+	padding: 16px 12px;
+	color: var(--md-ink);
+	font-size: 13px;
+}
+
+.doctor-info {
+	display: flex;
+	align-items: center;
+	gap: 11px;
+	min-width: 175px;
+}
+
+.doctor-avatar {
+	width: 38px;
+	height: 38px;
+	flex-shrink: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	background: var(--md-primary-soft);
+	color: var(--md-primary-dark);
+	font-weight: 700;
+	font-size: 15px;
+}
+
+.doctor-info strong {
+	display: block;
+	font-size: 13px;
+	color: var(--md-ink);
+}
+
+.doctor-info small {
+	display: block;
+	color: var(--md-muted);
+	font-size: 11px;
+	margin-top: 3px;
+}
+
+.fee-amount {
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.action-btn {
+	width: 32px;
+	height: 32px;
+	border: none;
+	border-radius: 7px;
+	margin-right: 4px;
+	background: transparent;
+	font-size: 15px;
+	transition: 0.2s;
+}
+
+.edit-btn {
+	color: var(--md-primary);
+	background: var(--md-primary-soft);
+}
+
+.edit-btn:hover {
+	background: var(--md-primary);
+	color: #fff;
+}
+
+.delete-btn {
+	color: #dc3545;
+	background: #fdebec;
+}
+
+.delete-btn:hover {
+	background: #dc3545;
+	color: #fff;
+}
+
+.doctor-table-footer {
+	border-top: 1px solid var(--md-border);
+	padding: 14px 4px 0;
+	color: var(--md-muted);
+	font-size: 12px;
+}
+
+.modal-content {
+	border: none;
+	border-radius: 14px;
+	overflow: hidden;
+}
+
+.modal-header {
+	padding: 20px 24px;
+	border-bottom: 1px solid var(--md-border);
+}
+
+.modal-title {
+	color: var(--md-ink);
+	font-size: 18px;
+	font-weight: 700;
+}
+
+.modal-subtitle {
+	color: var(--md-muted);
+	font-size: 13px;
+	margin: 4px 0 0;
+}
+
+.modal-body {
+	padding: 24px;
+}
+
+.doctor-form-note {
+	display: flex;
+	align-items: flex-start;
+	gap: 9px;
+	margin-top: 22px;
+	padding: 12px 14px;
+	background: var(--md-primary-soft);
+	color: var(--md-primary-dark);
+	border-radius: 8px;
+	font-size: 12px;
+}
+
+.doctor-form-note i {
+	font-size: 15px;
+}
+
+.modal-footer {
+	border-top: 1px solid var(--md-border);
+	margin-top: 20px;
+}
+
+@media ( max-width : 576px) {
+	.doctor-card-header {
+		align-items: stretch;
+	}
+	.doctor-search {
+		width: 100%;
+	}
+	.doctor-summary {
+		max-width: 100%;
+	}
+	.modal-body {
+		padding: 18px;
+	}
+}
